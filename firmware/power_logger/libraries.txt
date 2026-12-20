@@ -1,0 +1,5 @@
+DHT sensor library
+Adafruit Unified Sensor
+RTClib
+LiquidCrystal I2C
+PubSubClient
