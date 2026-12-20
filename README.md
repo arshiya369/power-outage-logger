@@ -1,5 +1,7 @@
 # Power Outage & Room Temperature Logger
 
+**[Live 3D demo](https://arshiya369.github.io/power-outage-logger/)**
+
 An ESP32-based IoT system that detects mains power outages in real time, measures how long each one lasts, tracks room temperature and humidity, and streams everything over MQTT to a Python logger (SQLite + Telegram alerts) and an interactive 3D digital-twin dashboard.
 
 Built as a university IoT course project. It runs entirely in the [Wokwi](https://wokwi.com) simulator, so no hardware is required.
@@ -24,7 +26,7 @@ Built as a university IoT course project. It runs entirely in the [Wokwi](https:
    MQTT broker (HiveMQ public by default)
         |                         |
         v                         v
- server/logger_bot.py      dashboard/index.html
+ server/logger_bot.py      docs/index.html
  SQLite + Telegram         3D digital twin (MQTT over WebSocket)
 ```
 
@@ -43,15 +45,14 @@ firmware/
   power_logger/      Main ESP32 sketch, Wokwi diagram, library list
   tests/             Four staged tests: I/O, sensors, network/MQTT, edge cases
 server/              Python MQTT logger and Telegram bot
-dashboard/           3D digital twin (open index.html in a browser)
-docs/                Full project guide (Persian)
+docs/                3D digital twin (index.html, served via GitHub Pages) and the full project guide (Persian)
 ```
 
 ## Quick start
 
 ### 1. Try the dashboard (no setup)
 
-Open `dashboard/index.html` in a modern browser. *Demo replay* starts automatically; switch to *Manual* to cut and restore mains yourself.
+Open the [live demo](https://arshiya369.github.io/power-outage-logger/), or open `docs/index.html` locally in a modern browser. *Demo replay* starts automatically; switch to *Manual* to cut and restore mains yourself.
 
 ### 2. Run the firmware in Wokwi
 
@@ -91,7 +92,7 @@ ESP32 / Arduino (C++), PubSubClient, RTClib, DHT, LiquidCrystal I2C, Python 3, p
 
 ## Third-party software
 
-`dashboard/index.html` embeds [Three.js](https://threejs.org) (MIT License, Copyright 2010-2021 Three.js Authors); its license notice is preserved inside the file.
+`docs/index.html` embeds [Three.js](https://threejs.org) (MIT License, Copyright 2010-2021 Three.js Authors); its license notice is preserved inside the file.
 
 ## License
 
